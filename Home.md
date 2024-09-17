@@ -14,7 +14,7 @@ For basic functions like turning on and off or basic navigation, the terminal ca
 
 Curious to see how it works in action? Check out our demo video on [YouTube](https://youtu.be/9HRPDOEo8KA)!
 
-[![Video Thumbnail](assets/Thumbnail.png){width=300px}](https://youtu.be/9HRPDOEo8KA)
+[![Video Thumbnail](https://github.com/cynex0/wiomote/blob/main/assets/Thumbnail.png?raw=true)](https://youtu.be/9HRPDOEo8KA)
 
 ## Purpose and Benefits
 
@@ -31,7 +31,7 @@ The system's architecture is based on an _MQTT Broker_ alongside various hardwar
 - **WIO Terminal:** The hardware component responsible for receiving commands and controlling devices.
 - **Android App:** The mobile application responsible for sending commands to the WIO Terminal and establishing wireless communication.
 
-![Architecture](assets/Architecture.svg)
+![Architecture](https://raw.githubusercontent.com/cynex0/wiomote/688d0460c10163e5ed1e293fe75a5c7e95788384/assets/Architecture.svg)
 
 ## Dependencies & Requirements
 
